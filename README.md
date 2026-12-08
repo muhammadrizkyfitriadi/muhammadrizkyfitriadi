@@ -54,3 +54,11 @@
   <a href="https://linkedin.com/in/muhammad-rizky-fitriadi-7aaaa542b"><img src="https://img.shields.io/badge/LinkedIn-7b2cbf?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:muhammadrizkyfitriadi@gmail.com"><img src="https://img.shields.io/badge/Email-c77dff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
+
+<img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/footer.svg" width="100%" alt="footer" />
+
+
+
+
+
+
