@@ -15,11 +15,12 @@
 ## 👾about me
 
 ```diff
-+ 🔭 Sedang mengerjakan : [nama proyek]
-+ 🌱 Sedang belajar     : [teknologi]
-+ 💬 Tanya aku soal     : [topik keahlian]
-+ 📍 Lokasi             : Banjarmasin, Kalimantan Selatan
-+ ⚡ Fun fact           : [hal unik tentang kamu]
++ 🎀 Panggil aku       : elmarleci
++ 📍 Dari              : Banjarmasin, Kalimantan Selatan
++ 💻 Lagi belajar      : C, Web Development, Python
++ 🔭 Lagi bikin        : project kecil buat latihan
++ 🎧 Hobi              : nonton anime, dengerin musik, ngoding santai
++ 🌙 Mood coding       : malam hari + playlist favorit
 ```
 
 ---
@@ -49,7 +50,7 @@
 ## 📫 Hubungi Aku
 
 <p align="center">
-  <a href="https://instagram.com/USERNAME-IG"><img src="https://img.shields.io/badge/Instagram-9d4edd?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/USERNAME-LINKEDIN"><img src="https://img.shields.io/badge/LinkedIn-7b2cbf?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:emailkamu@gmail.com"><img src="https://img.shields.io/badge/Email-c77dff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://instagram.com/m.rizky_fitriadi07"><img src="https://img.shields.io/badge/Instagram-9d4edd?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/muhammad-rizky-fitriadi"><img src="https://img.shields.io/badge/LinkedIn-7b2cbf?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="mailto:muhammadrizkyfitriadi@gmail.com"><img src="https://img.shields.io/badge/Email-c77dff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
