@@ -39,7 +39,7 @@
   <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/stats.svg" width="100%" alt="stats" />
 </p>
 
-## 📈 Grafik Aktivitas
+## 📈 Activity Chart
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/activity.svg" width="100%" alt="activity" />
@@ -47,7 +47,7 @@
 
 ---
 
-## 📫 Hubungi Aku
+## 📫 Contact Me
 
 <p align="center">
   <a href="https://instagram.com/m.rizky_fitriadi07"><img src="https://img.shields.io/badge/Instagram-9d4edd?style=for-the-badge&logo=instagram&logoColor=white" /></a>
