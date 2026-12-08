@@ -12,7 +12,7 @@
 
 ---
 
-## 💜 about me
+## 👾about me
 
 ```diff
 + 🔭 Sedang mengerjakan : [nama proyek]
