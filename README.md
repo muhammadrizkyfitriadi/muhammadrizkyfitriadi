@@ -51,6 +51,6 @@
 
 <p align="center">
   <a href="https://instagram.com/m.rizky_fitriadi07"><img src="https://img.shields.io/badge/Instagram-9d4edd?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://linkedin.com/in/muhammad-rizky-fitriadi"><img src="https://img.shields.io/badge/LinkedIn-7b2cbf?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://linkedin.com/in/muhammad-rizky-fitriadi-7aaaa542b"><img src="https://img.shields.io/badge/LinkedIn-7b2cbf?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:muhammadrizkyfitriadi@gmail.com"><img src="https://img.shields.io/badge/Email-c77dff?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
