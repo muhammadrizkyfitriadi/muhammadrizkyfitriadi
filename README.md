@@ -42,7 +42,7 @@
 ## 📈 Activity Chart
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/activity.svg" width="100%" alt="activity" />
+  <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/activiti.svg" width="100%" alt="activity" />
 </p>
 
 ---
