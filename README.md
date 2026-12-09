@@ -1,7 +1,7 @@
 <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/header.svg" width="100%" alt="header" />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/typing.svg" alt="typing" />
+  <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/typiing.svg" alt="typing" />
 </div>
 
 <p align="center">
@@ -36,7 +36,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/stats.svg" width="100%" alt="stats" />
+  <img src="https://raw.githubusercontent.com/muhammadrizkyfitriadi/muhammadrizkyfitriadi/main/statss.svg" width="100%" alt="stats" />
 </p>
 
 ## 📈 Activity Chart
