@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="210" viewBox="0 0 800 210">
+  <style>
+    text{font-family:'Segoe UI',Ubuntu,Arial,sans-serif;text-anchor:middle}
+    .big{font-size:38px;font-weight:700;fill:#fff} .lbl{font-size:16px;fill:#e0aaff} .sub{font-size:13px;fill:#9d4edd}
+    .title{font-size:15px;font-weight:600;fill:#c77dff;letter-spacing:2px}
+    .float{animation:fl 3.2s ease-in-out infinite} @keyframes fl{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}
+    .pulse{animation:pu 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+    @keyframes pu{0%,100%{transform:scale(1)}50%{transform:scale(1.12)}}
+    .a{animation-delay:0s} .b{animation-delay:.6s} .c{animation-delay:1.2s}
+    .glow{animation:gl 3s ease-in-out infinite} @keyframes gl{50%{stroke-opacity:.35}}
+  </style>
+  <rect x="1" y="1" width="798" height="208" rx="14" fill="#0d1117" stroke="#7b2cbf" stroke-width="2" class="glow"/>
+  <rect x="1" y="1" width="798" height="208" rx="14" fill="none" stroke="#e0aaff" stroke-width="3" stroke-linecap="round" pathLength="1000" stroke-dasharray="140 860">
+    <animate attributeName="stroke-dashoffset" from="0" to="-1000" dur="5s" repeatCount="indefinite"/></rect>
+  <circle cx="35" cy="196" r="1.6" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="6.8s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="6.8s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="141" cy="196" r="1.6" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="5.6s" begin="1.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="5.6s" begin="1.5s" repeatCount="indefinite"/></circle><circle cx="221" cy="196" r="2.1" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="4.6s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="4.6s" begin="0.3s" repeatCount="indefinite"/></circle><circle cx="302" cy="196" r="2.7" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="4.3s" begin="1.7s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="4.3s" begin="1.7s" repeatCount="indefinite"/></circle><circle cx="388" cy="196" r="2.4" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="6.8s" begin="2.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="6.8s" begin="2.5s" repeatCount="indefinite"/></circle><circle cx="476" cy="196" r="3.0" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="5.7s" begin="1.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="5.7s" begin="1.6s" repeatCount="indefinite"/></circle><circle cx="566" cy="196" r="2.1" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="5.7s" begin="0.5s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="5.7s" begin="0.5s" repeatCount="indefinite"/></circle><circle cx="672" cy="196" r="2.7" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="4.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="4.4s" begin="1.2s" repeatCount="indefinite"/></circle><circle cx="750" cy="196" r="1.8" fill="#e0aaff" opacity="0"><animate attributeName="cy" values="196;60" dur="4.3s" begin="2.3s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0.9;0" dur="4.3s" begin="2.3s" repeatCount="indefinite"/></circle>
+  <text x="400.0" y="34" class="title">CONTRIBUTION STATS - @muhammadrizkyfitriadi</text>
+  <g class="float a"><text x="135" y="92" class="big pulse a">161</text><text x="135" y="124" class="lbl">Total (12 bulan)</text><text x="135" y="148" class="sub">Data 1 tahun terakhir</text></g>
+  <g class="float c"><text x="665" y="92" class="big pulse c">3</text><text x="665" y="124" class="lbl">Streak Terpanjang</text><text x="665" y="148" class="sub">Oct 8 - Oct 10</text></g>
+  <g class="float b">
+    <circle cx="400" cy="92" r="42" fill="none" stroke="#2a1442" stroke-width="8"/>
+    <circle cx="400" cy="92" r="42" fill="none" stroke="#c77dff" stroke-width="8" stroke-linecap="round" stroke-dasharray="263.9" stroke-dashoffset="263.9" transform="rotate(-90 400 92)">
+      <animate attributeName="stroke-dashoffset" values="263.9;88.0;88.0;263.9" keyTimes="0;0.3;0.85;1" dur="7s" repeatCount="indefinite"/></circle>
+    <text x="400" y="104" class="big pulse b" style="font-size:34px">2</text>
+    <text x="400" y="162" class="lbl" style="font-weight:700">Streak Sekarang</text>
+    <text x="400" y="184" class="sub">Dec 8 - Dec 9</text>
+  </g>
+  <text x="135" y="176" class="sub">12 hari aktif | terbaik: 100 (Dec 9)</text>
+</svg>
